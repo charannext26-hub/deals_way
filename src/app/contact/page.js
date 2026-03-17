@@ -1,14 +1,14 @@
 import Link from 'next/link';
 
-export default function PrivacyPolicy() {
+export default function ContactUs() {
   return (
     <main className="min-h-screen bg-[#f0f2f5] p-4 md:p-8 font-sans pb-24">
       <div className="max-w-4xl mx-auto bg-white rounded-2xl shadow-sm border border-gray-100 p-6 md:p-10 mt-4">
         
-        <h1 className="text-2xl md:text-4xl font-black text-gray-900 mb-6">Privacy Policy</h1>
+        <h1 className="text-2xl md:text-4xl font-black text-gray-900 mb-6">Contact Us</h1>
         
         <div className="prose prose-sm md:prose-base text-gray-600 leading-relaxed">
-          <p>Welcome to Metrova! to fill free to contact us.</p>
+          <p>Welcome to Metrova! to feel free to contact us</p>
           <p>
             Yahan par aap apna contact us ka lamba text daal sakte ho. Aap internet se koi bhi free "Privacy Policy Generator" use karke apne site ka text generate karke yahan paste kar sakte hain.
           </p>
