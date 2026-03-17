@@ -2,8 +2,12 @@ import ProductGrid from './ProductGrid';
 
 export default async function Home() {
   // API se latest deals lana (Server Side par)
-  const res = await fetch('https://cb.metrovatech.com/ms_post/api_deals.php?action=latest', { 
-    cache: 'no-store' 
+ const res = await fetch('https://cb.metrovatech.com/ms_post/api_deals.php?action=latest', {
+    cache: 'no-store',
+    headers: {
+      'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36',
+      'Accept': 'application/json'
+    }
   });
   const json = await res.json();
   const deals = json.data || [];
